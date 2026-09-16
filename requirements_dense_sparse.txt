@@ -1,0 +1,8 @@
+# Requirements for Dense and Sparse InceptionV3 variants
+# Install TorchSparse separately — see install/install_torchsparse_roihu.txt
+torch>=2.0.0
+numpy>=1.24
+pandas>=1.5
+scikit-learn>=1.2
+laspy>=2.0
+tqdm>=4.65

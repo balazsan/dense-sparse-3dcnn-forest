@@ -1,0 +1,8 @@
+# Requirements for ME Vox and ME PC variants
+# Install MinkowskiEngine separately — see install/install_sparse3dme_roihu.md
+torch>=2.10.0
+numpy>=1.24
+pandas>=1.5
+scikit-learn>=1.2
+laspy>=2.0
+tqdm>=4.65
