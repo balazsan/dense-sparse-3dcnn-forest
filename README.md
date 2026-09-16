@@ -1,4 +1,5 @@
 # Architecture Matters: Dense and Sparse 3D CNNs for ALS-Based Forest Inventory in the Boreal Zone
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22788816.svg)](https://doi.org/10.5281/zenodo.22788816)
 
 This repository contains the code for the paper:
 
