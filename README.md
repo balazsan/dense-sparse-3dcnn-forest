@@ -193,4 +193,4 @@ This work was supported by the Research Council of Finland flagship projects UNI
 
 ## Licence
 
-This code is released under the [MIT Licence](LICENSE).
+This code is released under the [Creative Commons Attribution-ShareAlike 4.0 International licence](LICENSE).
