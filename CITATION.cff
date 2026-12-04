@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Code for comparing dense and sparse convolutional neural networks for predicting forest stand variables from airborne laser scanning data"
+type: software
+authors:
+  - family-names: Balazs
+    given-names: Andras
+  - family-names: Kangas
+    given-names: Annika
+  - family-names: Tuominen
+    given-names: Sakari
+  - family-names: Kukkonen
+    given-names: Mikko
+  - family-names: Packalen
+    given-names: Petteri
+version: 2.0.0
+date-released: 2026-12-04
+license: MIT
+repository-code: "https://github.com/balazsan/dense-sparse-3dcnn-forest"
+keywords:
+  - airborne laser scanning
+  - forest inventory
+  - sparse convolution
+  - deep learning
+  - convolutional neural network
